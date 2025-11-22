@@ -127,6 +127,16 @@
 .achievement-title { font-weight:700; color:var(--text-primary) }
 .achievement-desc { color:var(--text-tertiary); font-size:13px }
 .achievement-badge { font-weight:700; color:var(--icon-green-color); background: rgba(16,185,129,0.08); padding:6px 8px; border-radius:10px; font-size:12px }
+.achievement-badge.badge-progress { /* '진행 중' 상태용: 텍스트 회색으로 변경 */
+    color: var(--text-muted);
+    /* 배경을 좀 더 중립적으로 해서 '달성 완료'와 구분되게 함 */
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.04);
+}
+.achievement-badge.badge-done { /* 기존 달성완료 스타일을 명시적으로 유지 */
+    color: var(--icon-green-color);
+    background: rgba(16,185,129,0.08);
+}
 
 .next-goal { margin: 28px 40px; padding: 18px; background: linear-gradient(180deg, var(--card-bg-from), var(--card-bg-to)); border-radius: 12px; border:1px solid var(--card-border) }
 .next-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px }

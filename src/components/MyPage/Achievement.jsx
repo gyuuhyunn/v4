@@ -61,7 +61,7 @@ export default function Achievment() {
                             <div className="achievement-title">{a.title}</div>
                             <div className="achievement-desc">{a.desc}</div>
                         </div>
-                        <div className="achievement-badge">{a.achieved ? '달성 완료' : '진행 중'}</div>
+                        <div className={`achievement-badge ${a.achieved ? 'badge-done' : 'badge-progress'}`}>{a.achieved ? '달성 완료' : '진행 중'}</div>
                     </div>
                 ))}
             </section>
